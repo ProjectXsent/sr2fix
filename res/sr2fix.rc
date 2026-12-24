@@ -1,0 +1,39 @@
+#include <windows.h>
+#include <commctrl.h>
+
+
+106 DIALOGEX 0, 0, 325, 179
+STYLE 0x80C000C8L
+EXSTYLE 0x00000000L
+CAPTION "Soul Reaver 2 Setup Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+    CONTROL "OK", 1, "Button", 0x50010001L, 7, 158, 100, 14, 0x00000000L
+    CONTROL "Exit", 2, "Button", 0x50010000L, 218, 158, 100, 14, 0x00000000L
+    CONTROL "Graphical options", -1, "Button", 0x50000007L, 7, 7, 311, 144, 0x00000000L
+    CONTROL "Reset settings", 3, "Button", 0x50010000L, 113, 158, 100, 14, 0x00000000L
+    CONTROL "Rendering device", -1, "Static", 0x50020000L, 12, 17, 300, 8, 0x00000000L
+    CONTROL "", 1001, "ComboBox", 0x50210003L, 12, 28, 300, 150, 0x00000000L
+    CONTROL "Resolution and color depth", -1, "Static", 0x50020000L, 12, 44, 300, 8, 0x00000000L
+    CONTROL "", 1002, "ComboBox", 0x50210003L, 12, 54, 300, 150, 0x00000000L
+    CONTROL "Enable fullscreen VSync", 1003, "Button", 0x50010003L, 12, 98, 146, 10, 0x00000000L
+    CONTROL "Enable Motion Blur", 1004, "Button", 0x50010003L, 166, 98, 146, 10, 0x00000000L
+    CONTROL "Low quality textures", 1005, "Button", 0x50010003L, 12, 110, 146, 10, 0x00000000L
+    CONTROL "Enable Antialiasing (MSAA)", 1006, "Button", 0x50010003L, 166, 110, 146, 10, 0x00000000L
+    CONTROL "Disable full motion videos", 1007, "Button", 0x50010003L, 12, 123, 146, 10, 0x00000000L
+    CONTROL "Enable Windowed mode", 1008, "Button", 0x50010003L, 166, 123, 146, 10, 0x00000000L
+    CONTROL "Framerate", -1, "Static", 0x50020000L, 12, 69, 141, 8, 0x00000000L
+    CONTROL "", 1009, "ComboBox", 0x50210003L, 166, 79, 146, 150, 0x00000000L
+    CONTROL "Texture filtering", -1, "Static", 0x50020000L, 166, 69, 141, 8, 0x00000000L
+    CONTROL "", 1010, "ComboBox", 0x50210003L, 12, 79, 146, 150, 0x00000000L
+    CONTROL "Skip intro logos", 1011, "Button", 0x50010003L, 12, 135, 146, 10, 0x00000000L
+END
+EDGE.PSO RCDATA "shaders/EDGE.PSO"
+EDGE.VSO RCDATA "shaders/EDGE.VSO"
+GAMMA.CSO RCDATA "shaders/GAMMA.CSO"
+NEIGH.PSO RCDATA "shaders/NEIGH.PSO"
+NEIGH.VSO RCDATA "shaders/NEIGH.VSO"
+WEIGHTS.PSO RCDATA "shaders/WEIGHTS.PSO"
+WEIGHTS.VSO RCDATA "shaders/WEIGHTS.VSO"
+AREA.BIN RCDATA "textures/AREA.BIN"
+SEARCH.BIN RCDATA "textures/SEARCH.BIN"
