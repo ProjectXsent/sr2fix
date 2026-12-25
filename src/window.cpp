@@ -114,8 +114,9 @@ void __cdecl CreateGameWindow() {
     RegisterClassA(&wc);
 
     const WindowMode mode = CurrentWindowMode();
-    // without this, Windows display scaling would blur the picture stretched over the monitor
-    if (mode == WindowMode::Borderless) SetProcessDPIAware();
+    // Without this, Windows display scaling stretches the window and misreports the monitor size.
+    // Set it in every mode: borderless can be picked later, from the menu.
+    SetProcessDPIAware();
     const DWORD style = Style(mode);
     const DWORD exStyle = mode == WindowMode::Fullscreen ? WS_EX_TOPMOST : 0;
     int width = *reinterpret_cast<int*>(0x6BC63C), height = *reinterpret_cast<int*>(0x6BC640);

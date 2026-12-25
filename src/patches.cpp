@@ -9,6 +9,7 @@
 #include "graphics.h"
 #include <initializer_list>
 #include "window.h"
+#include "camera.h"
 #include "culling.h"
 #include "extras.h"
 #include "extra_menu.h"
@@ -119,6 +120,7 @@ bool InstallHooks() {
     ok &= InstallHudHooks();
     ok &= InstallExtraHooks();
     ok &= InstallExtraMenuHooks();
+    ok &= InstallCameraHooks();
     ok &= InstallInputHook();
     ok &= InstallMenuHooks();
     ok &= HookCall(0x4B89B0, reinterpret_cast<const void*>(&ShowSplash), false, 0xE9);

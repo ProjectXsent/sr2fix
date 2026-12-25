@@ -169,7 +169,7 @@ bool InstallHudHooks() {
     bool ok = Redirect(0x4B27DD, kRotated, rotated);   // compass
     ok &= Redirect(0x4B2807, kUpright, upright);       // compass marker
     ok &= Redirect(0x4B2895, kUpright, upright);       // bottom-left element icon
-    ok &= Redirect(0x4C4EA6, kRotated, rotated);       // health spiral, bottom right
+    ok &= Redirect(0x4C4EA6, kRotated, rotated);       // rotating sprite, bottom right
     ok &= HookPictures();
 
     const auto centred = reinterpret_cast<const void*>(&NarrowQuads<0>);

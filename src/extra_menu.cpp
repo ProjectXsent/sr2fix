@@ -63,7 +63,7 @@ int __cdecl BuildExtraMenu(int selected) {
     AddItem(menu, FramerateItem, nullptr, 0, 0, "framerate: <%d fps>",
             kRates[g_extra.framerate < 3 ? g_extra.framerate : 1]);
     AddItem(menu, VSyncItem, nullptr, 0, 0, "fullscreen vsync: <%s>", OnOff(Flag(0x6BC654)));
-    if (!Flag(0x759780))   // same condition as Soul Fixer
+    if (!Flag(0x759780))
         AddItem(menu, MotionBlurItem, nullptr, 0, 0, "motion blur: <%s>", OnOff(Flag(0x6BC660)));
     // "back" entry, using the game's own callback and text
     AddItem(menu, reinterpret_cast<ItemCallback>(0x47AC10), nullptr, 0, 0x18, GameText(Flag(0x6BC70C) ? 4 : 0x11));

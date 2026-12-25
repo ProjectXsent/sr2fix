@@ -14,7 +14,7 @@ cmake_policy(SET CMP0091 NEW)
 #   AUTO    static; if the SDL3 source can't be had (offline, no git), the VC package instead
 #   STATIC  built into d3d8.dll (-DSDL3_SOURCE_DIR=<path> uses a local checkout)
 #   SHARED  the prebuilt package in external/SDL3-VC (or -DSDL3_VC_DIR=<path>); needs SDL3.dll
-set(SR2FIX_SDL3 AUTO CACHE STRING "How to link SDL3: AUTO, STATIC or SHARED")
+set(SR2FIX_SDL3 SHARED CACHE STRING "How to link SDL3: AUTO, STATIC or SHARED")
 set_property(CACHE SR2FIX_SDL3 PROPERTY STRINGS AUTO STATIC SHARED)
 set(SDL3_VC_DIR "${CMAKE_CURRENT_SOURCE_DIR}/external/SDL3-VC" CACHE PATH "SDL3 VC development package")
 set(SDL3_REPOSITORY https://github.com/libsdl-org/SDL.git)
@@ -78,6 +78,7 @@ add_library(sr2fix SHARED
   src/hud.cpp
   src/extras.cpp
   src/extra_menu.cpp
+  src/camera.cpp
   src/splash.cpp
   src/smaa.cpp
   src/postfx.cpp
